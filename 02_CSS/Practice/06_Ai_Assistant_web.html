@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+      nav {
+        background-color: #828282;
+        color: white;
+        height: 60px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-around;
+        text-align: center;
+      }
+      .name {
+        font-size: 25px;
+        font-weight: 700;
+      }
+      .menu {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 10px;
+      }
+      .m-item {
+        cursor: pointer;
+      }
+      main {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+      }
+      .free {
+        height: 95vh;
+        width: 50%;
+        background-color: black;
+        color: white;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        text-align: center;
+      }
+      .pro {
+        height: 95vh;
+        width: 50%;
+        background-color: lightblue;
+        color: black;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        text-align: center;
+      }
+      .started {
+        font-size: 25px;
+      }
+      .rate {
+        font-size: 35px;
+      }
+      .btn {
+        height: 40px;
+        width: 100px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .btn1 {
+        color: black;
+        background-color: white;
+        border-radius: 7px;
+      }
+      .btn2 {
+        color: white;
+        background-color: black;
+        border-radius: 7px;
+      }
+      footer {
+        background-color: #828282;
+        color: white;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .ai{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: 900;
+        border-radius: 50%;
+        border: 2px solid white;
+        background-color: darkblue;
+        height: 70px;
+        width: 70px;
+        position: fixed;
+        bottom: 50px;
+        right: 10px;
+        cursor: pointer;
+      }
+      @media (max-width: 1000px) {
+        main {
+          flex-direction: column;
+          box-sizing: content-box;
+        }
+        .free,
+        .pro {
+          width: 100%;
+        }
+      }
+    </style>
+    <title>Get This Product Free or there pro version</title>
+  </head>
+  <body>
+    <nav>
+      <div class="name">Product</div>
+      <div class="menu">
+        <div class="m-item">Home</div>
+        <div class="m-item">About</div>
+        <div class="m-item">Contact</div>
+        <div class="m-item">Purchase</div>
+      </div>
+    </nav>
+    <main>
+      <div class="free">
+        <div class="started">Get Started</div>
+        <div class="description">
+          Get A 3 months trail of this Software for free no Signup or Payment
+          Required .
+          <div class="rate">$ 0.00</div>
+        </div>
+        <br />
+        <div class="btn btn1">Start Now</div>
+      </div>
+      <div class="pro">
+        <div class="started">Get Started</div>
+        <div class="description">
+          Get Started with Profesional Level & buy a Full Software.
+          <div class="rate">$ 1000.00</div>
+        </div>
+        <br />
+        <div class="btn btn2">Start Now</div>
+      </div>
+    </main>
+    <div class="ai">Help</div>
+    <footer>CopyRight &copy; - All Right Reserved 2026</footer>
+  </body>
+</html>

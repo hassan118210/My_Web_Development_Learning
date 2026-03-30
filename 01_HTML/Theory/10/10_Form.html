@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+  </head>
+  <body>
+    <!-- to create a form we use form element and give them an action attribute with some link which will be redirected after filling the form, we give them a mettod get or post -->
+    <form action="action.html" method="get">
+      <!-- label is use to define a label for an input item -->
+      <label for="name">User Name:</label>
+      <!-- input type="text" is use to add a text data field -->
+      <!-- required is use to set the field as must be filled -->
+      <!-- placeholder is use to add a light grey text which represents about this field -->
+      <input required id="name" type="text" placeholder="Enter your name" />
+      <br />
+      <br />
+      <label for="mail">Email:</label>
+      <!-- input type="mail" is use to add a email field -->
+      <input
+        required
+        type="email"
+        name="mail"
+        id="mail"
+        placeholder="Enter Your Email"
+      />
+      <br />
+      <br />
+      <label for="password">password</label>
+      <!-- input type="password" is use to add a password field -->
+      <input
+        type="password"
+        name="password"
+        id="password"
+        placeholder="Enter your password"
+      />
+      <br />
+      <br />
+      <label for="phone">Phone Number</label>
+      <!-- input type="tel" is use to add a phone number field -->
+      <input
+        disabled
+        type="tel"
+        name="phone"
+        id="phone"
+        placeholder="Enter Phone Number"
+      />
+      <br />
+      <br />
+      <label for="sendsms">Did you want to recieve SMS</label>
+      <!-- input type="checkbox" is use to add a checkbox -->
+      <input type="checkbox" name="sendsms" id="sendsms" />
+      <br />
+      <br />
+      <!-- Some less Commonly Used types of input -->
+      <!-- <input type="range" name="" id=""> -->
+      <!-- <input type="color" name="" id=""> -->
+      <!-- <input type="datetime-local" name="" id=""> -->
+       <!-- <input type="button" value="Click"> -->
+      <br />
+      <!-- input type="hidden" is use to add a hidden from user field -->
+      <input type="hidden" name="keys" value="1000-234-54332" />
+      <label for="fno">Form Number</label>
+      <!-- input type="number" is use to add a number selection field we can set minimum & maximum number by using min & max attribute -->
+      <input disabled type="number" name="fno" id="fno" value="0018245" />
+      <br />
+      <br />
+      <div>Select Your Gender</div>
+      <label for="male">male</label>
+      <!-- input type="radio" is use to add a radio selection field -->
+      <input type="radio" name="male" id="male" />
+      <label for="female">female</label>
+      <input type="radio" name="female" id="female" />
+      <br />
+      <br />
+      <label for="Education">Select Your Education</label>
+      <!-- select element represents a control for selecting amongst a set of options -->
+      <select name="Education" id="Education">
+        <!-- optgroup is use to create a group of options -->
+        <!-- we can define a group name by using label attribute -->
+        <!-- disable is use to disable a selection of field -->
+        <optgroup label="primary">
+          <option value="1" disabled>Class 1</option>
+          <option value="2" disabled>Class 2</option>
+          <option value="3" disabled>Class 3</option>
+          <option value="4" disabled>Class 4</option>
+          <option value="5">Class 5</option>
+          <option value="6">Class 6</option>
+          <option value="7">Class 7</option>
+        </optgroup>
+        <optgroup label="middle">
+          <!-- selected is use to set a option as default selected -->
+          <option value="8" selected>Class 8 (Middle)</option>
+        </optgroup>
+        <optgroup label="matric">
+          <option value="9">Class 9</option>
+          <option value="10">Class 10 (Matric / O level)</option>
+        </optgroup>
+      </select>
+      <br />
+      <br />
+      <label for="resume">Add resume Here</label>
+      <!-- input type="file" is use to add file uploading field . if we want to allow to upload multiple file we use multiple attribute -->
+      <input multiple accept="*" type="file" name="resume" id="resume" />
+      <br />
+      <br />
+      <div>Please Leave a Comment</div>
+      <!-- The textarea element represents a multiline plain text edit control for the element's raw value -->
+      <textarea cols="50" rows="20" name="comment" id="comment"></textarea>
+      <br />
+      <br />
+      <!-- input type="reset" is use to create a reset button -->
+      <input type="reset" value="Reset Form" />
+      <!-- input type="submit" is use to create a submit button -->
+      <input type="submit" value="Submit Form" />
+    </form>
+  </body>
+</html>

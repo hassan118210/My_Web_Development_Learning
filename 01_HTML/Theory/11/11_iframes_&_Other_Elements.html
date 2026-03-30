@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- To add Style in externel file -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- To add Style in internel file -->
+    <style>
+      body {
+        background-color: gray;
+        color: white;
+      }
+    </style>
+    <title>iframes & Other Elements</title>
+  </head>
+  <body>
+    <!-- The iframe element represents a nested browsing context . its display an external html file or linked website -->
+    <iframe
+      height="500"
+      width="700"
+      src="https://www.youtube.com"
+      frameborder="0"
+      sandbox=""
+    ></iframe>
+    <br />
+    <br />
+    <br />
+    <progress></progress>
+    <!-- Canvas is use to create graphics, flow charts and drawings -->
+    <canvas></canvas>
+    <!-- To Add script in internel file -->
+    <script>
+        alert("Hello World");
+        </script>
+        <!-- To Add script in externel file -->
+         <script src="script.js" defer></script>
+  </body>
+</html>

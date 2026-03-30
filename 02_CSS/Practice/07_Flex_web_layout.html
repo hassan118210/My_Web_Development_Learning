@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+      nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        background-color: darkblue;
+        color: white;
+      }
+      .logo {
+        width: 60px;
+        border-radius: 50%;
+      }
+      .menu {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+      }
+      .menu-items {
+        cursor: pointer;
+        font-weight: 600;
+      }
+      header {
+        height: 45vh;
+        background-image: url(assets/My\ developer\ logo.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: max(100%, 400px);
+      }
+      main {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        padding: 20px;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      .pic{
+        width: 250px;
+        border: 2px solid black;
+        border-radius: 10px;
+      }
+      .card {
+        width: 300px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+      }
+      footer{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 50px;
+        background-color: #cfcfcf;
+      }
+    </style>
+    <title>Web Layout Using Flex box</title>
+  </head>
+  <body>
+    <nav>
+      <img src="assets/My developer logo.png" class="logo" />
+      <div class="menu">
+        <div class="menu-items">Home</div>
+        <div class="menu-items">About</div>
+        <div class="menu-items">Contact</div>
+      </div>
+    </nav>
+    <header></header>
+    <main>
+      <div class="card">
+        <img src="assets/My developer logo.png" class="pic" />
+        <h2 class="heading">Learn More About</h2>
+        <div class="content">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti
+          delectus rem molestias voluptatum ipsum illum ipsa nobis quis, laborum
+          ab doloremque nesciunt ullam eos perspiciatis? Atque impedit corrupti
+          ullam ut.
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/My developer logo.png" class="pic" />
+        <h2 class="heading">Learn More About</h2>
+        <div class="content">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti
+          delectus rem molestias voluptatum ipsum illum ipsa nobis quis, laborum
+          ab doloremque nesciunt ullam eos perspiciatis? Atque impedit corrupti
+          ullam ut.
+        </div>
+      </div>
+      <div class="card">
+        <img src="assets/My developer logo.png" class="pic" />
+        <h2 class="heading">Learn More About</h2>
+        <div class="content">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti
+          delectus rem molestias voluptatum ipsum illum ipsa nobis quis, laborum
+          ab doloremque nesciunt ullam eos perspiciatis? Atque impedit corrupti
+          ullam ut.
+        </div>
+      </div>
+    </main>
+    <footer> Made with ☕ & ❤️ | 2026 </footer>
+  </body>
+</html>
